@@ -20,10 +20,20 @@
 <meta property="og:image:height" content="630"/>
 <meta property="og:image:alt" content="Borkwei We, Nii Tetteh Santeo Gate, beside a chilli pepper plant, the clan symbol"/>
 <meta name="twitter:card" content="summary_large_image"/>
-<link rel="preconnect" href="https://fonts.googleapis.com"/>
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Crimson+Pro:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet"/>
+<link rel="canonical" href="https://josephbortey2003-droid.github.io/BokweiWe-FamilySite/"/>
+<link rel="preload" href="fonts/playfair-display-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin/>
+<link rel="preload" href="fonts/crimson-pro-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin/>
 <style>
+@font-face{font-family:'Playfair Display';font-weight:600;font-style:normal;font-display:swap;src:url(fonts/playfair-display-latin-600-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}
+@font-face{font-family:'Playfair Display';font-weight:600;font-style:normal;font-display:swap;src:url(fonts/playfair-display-latin-ext-600-normal.woff2) format('woff2');unicode-range:U+0100-0130,U+0132-0151,U+0154-02BA,U+1E00-1EFF;}
+@font-face{font-family:'Playfair Display';font-weight:400;font-style:italic;font-display:swap;src:url(fonts/playfair-display-latin-400-italic.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}
+@font-face{font-family:'Playfair Display';font-weight:400;font-style:italic;font-display:swap;src:url(fonts/playfair-display-latin-ext-400-italic.woff2) format('woff2');unicode-range:U+0100-0130,U+0132-0151,U+0154-02BA,U+1E00-1EFF;}
+@font-face{font-family:'Crimson Pro';font-weight:400;font-style:normal;font-display:swap;src:url(fonts/crimson-pro-latin-400-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}
+@font-face{font-family:'Crimson Pro';font-weight:400;font-style:normal;font-display:swap;src:url(fonts/crimson-pro-latin-ext-400-normal.woff2) format('woff2');unicode-range:U+0100-0130,U+0132-0151,U+0154-02BA,U+1E00-1EFF;}
+@font-face{font-family:'Crimson Pro';font-weight:500;font-style:normal;font-display:swap;src:url(fonts/crimson-pro-latin-500-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}
+@font-face{font-family:'Crimson Pro';font-weight:500;font-style:normal;font-display:swap;src:url(fonts/crimson-pro-latin-ext-500-normal.woff2) format('woff2');unicode-range:U+0100-0130,U+0132-0151,U+0154-02BA,U+1E00-1EFF;}
+@font-face{font-family:'Crimson Pro';font-weight:400;font-style:italic;font-display:swap;src:url(fonts/crimson-pro-latin-400-italic.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}
+@font-face{font-family:'Crimson Pro';font-weight:400;font-style:italic;font-display:swap;src:url(fonts/crimson-pro-latin-ext-400-italic.woff2) format('woff2');unicode-range:U+0100-0130,U+0132-0151,U+0154-02BA,U+1E00-1EFF;}
 :root{
   --deep:#0a2e42;--sea:#0f4d67;--tide:#1a6a8a;--foam:#7fd0e8;--spray:#ddf3fa;
   --shore:#f0f7fb;--ink:#0a2535;--soft:#2b4f63;--line:#b5d5e2;--pepper:#c8201f;
@@ -36,15 +46,15 @@ body{font:400 1.1875rem/1.6 var(--text);background:var(--shore);color:var(--ink)
 a{color:inherit;}
 :focus-visible{outline:3px solid var(--pepper);outline-offset:3px;border-radius:3px;}
 .nav :focus-visible,.hero :focus-visible,.share :focus-visible{outline-color:var(--foam);}
-.wrap{max-width:900px;margin:0 auto;padding-inline:var(--gutter);}
+.wrap{max-width:1100px;margin:0 auto;padding-inline:var(--gutter);}
 
 /* Header */
 .nav{background:var(--deep);color:var(--spray);position:sticky;top:0;z-index:10;}
-.nav .wrap{max-width:1100px;display:flex;align-items:center;justify-content:space-between;min-height:60px;}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;min-height:60px;}
 .brand{display:flex;align-items:center;gap:.7rem;min-height:48px;text-decoration:none;font:600 1.15rem var(--display);white-space:nowrap;}
 .brand img{width:40px;height:40px;border-radius:50%;background:#fff;}
 .links{display:flex;list-style:none;margin-right:-.75rem;}
-.links a{display:flex;align-items:center;min-height:48px;padding:0 .75rem;text-decoration:none;font-size:1.125rem;}
+.links a{display:flex;align-items:center;min-height:48px;padding:0 .75rem;text-decoration:none;font-size:min(1.125rem,5vw);white-space:nowrap;}
 .links a:hover{text-decoration:underline;text-underline-offset:.35em;}
 
 /* Hero */
@@ -52,8 +62,8 @@ a{color:inherit;}
 .hero .plant{width:min(88%,360px);margin:2.4rem auto 0;}
 .hero>*{position:relative;}
 .hero .rings{position:absolute;left:50%;top:50%;width:900px;transform:translate(-50%,-50%);opacity:.13;pointer-events:none;}
-.hero h1{font:600 clamp(3.25rem,15vw,6.5rem)/1 var(--display);letter-spacing:-.015em;}
-.gate{font:italic 400 clamp(1.4rem,5.6vw,2.1rem)/1.3 var(--display);color:var(--foam);margin-top:.5rem;}
+.hero h1{font:600 min(15vw,6.5rem)/1 var(--display);letter-spacing:-.015em;}
+.gate{font:italic 400 min(6.2vw,2.1rem)/1.3 var(--display);color:var(--foam);margin-top:.5rem;}
 .tagline{max-width:33rem;margin:1.4rem auto 0;font-size:clamp(1.2rem,3vw,1.4rem);line-height:1.5;text-wrap:balance;}
 .button{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:.5rem 1.6rem;background:var(--spray);color:var(--deep);font-weight:500;font-size:1.1875rem;text-decoration:none;border-radius:4px;}
 .button:hover{background:#fff;}
@@ -97,7 +107,7 @@ h3{font:600 1.375rem/1.3 var(--display);color:var(--sea);}
 .history{background:#fff;}
 .chapter{border-top:1px solid var(--line);padding-top:1.4rem;margin-top:1.75rem;}
 .chapter p{margin-top:.4rem;max-width:36rem;}
-.lead+.chapter{margin-top:2.5rem;}
+.chapters{margin-top:2.5rem;}
 
 /* News */
 .news{list-style:none;margin-top:2rem;}
@@ -109,20 +119,34 @@ h3{font:600 1.375rem/1.3 var(--display);color:var(--sea);}
 /* Share + footer */
 .share{background:var(--sea);color:var(--spray);}
 .share h2{color:#fff;}
-.share .button{margin-top:1.6rem;}
+.share .button{margin-top:1.6rem;justify-self:start;}
 footer{background:var(--deep);color:var(--spray);padding:2rem 0;text-align:center;}
 footer b{display:block;font:600 1.2rem var(--display);}
 
 @media (max-width:479px){.brand span{display:none;}}
-@media (min-width:760px){
+@media (min-width:600px){
   .hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);align-items:center;column-gap:2rem;padding-inline:max(var(--gutter),calc((100vw - 1100px)/2 + var(--gutter)));text-align:left;}
-  .hero h1{font-size:clamp(3.5rem,7.4vw,5.9rem);white-space:nowrap;}
+  .hero h1{font-size:min(7.4vw,5.9rem);white-space:nowrap;}
+  .gate{font-size:min(3.6vw,2.1rem);}
   .hero-text{padding-bottom:4rem;}
   .tagline{margin-inline:0;text-wrap:pretty;}
   .hero .plant{width:100%;max-width:520px;margin-top:0;align-self:end;}
-  .chapter,.news li{display:grid;grid-template-columns:15rem 1fr;column-gap:2.5rem;}
-  .chapter p{margin-top:0;}
+}
+@media (min-width:600px) and (max-height:480px){
+  .hero{padding-top:1rem;}
+  .hero-text{padding-bottom:2.5rem;}
+  .tagline{margin-top:.8rem;font-size:1.1rem;}
+  .hero .button{margin-top:1rem;}
+  .hero .plant{max-width:330px;justify-self:center;}
+}
+@media (min-width:860px){
+  .chapters{margin-top:0;}
+  section .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);column-gap:clamp(3rem,7vw,6rem);align-items:start;}
+  .share .wrap{align-items:center;}
+  .share .button{margin-top:0;}
+  .descent,.news{margin-top:.4rem;}
   .descent li{padding-left:3.25rem;}
+  .chapter:first-child,.news li:first-child{border-top:0;padding-top:0;margin-top:.4rem;}
 }
 @media (prefers-reduced-motion:reduce){.plant *{animation:none!important;}html{scroll-behavior:auto;}}
 </style>
@@ -162,8 +186,8 @@ footer b{display:block;font:600 1.2rem var(--display);}
 </div>
 
 <section id="line"><div class="wrap">
-  <h2>From Nuumo Borketey Larwei to you</h2>
-  <p class="lead">Whether you grew up in Nungua or discovered your Ga roots later in life, you are welcome here. This is the line that joins us.</p>
+  <div><h2>From Nuumo Borketey Larwei to you</h2>
+  <p class="lead">Whether you grew up in Nungua or discovered your Ga roots later in life, you are welcome here. This is the line that joins us.</p></div>
   <ol class="descent">
     <li><strong>Nuumo Borketey Larwei</strong><span>Father of Nuumo Borkwei</span></li>
     <li><strong>Nuumo Borkwei</strong><span>Father of Nii Tetteh Santeo</span></li>
@@ -173,12 +197,14 @@ footer b{display:block;font:600 1.2rem var(--display);}
 </div></section>
 
 <section id="history" class="history"><div class="wrap">
-  <h2>Where we come from</h2>
-  <p class="lead">The Borkwei We family traces its roots to Nungua, one of the traditional Ga towns along the coast of Greater Accra, Ghana. We are a people shaped by the Atlantic, by the rhythms of Ga tradition, and by bonds of family that have held firm across generations.</p>
+  <div><h2>Where we come from</h2>
+  <p class="lead">The Borkwei We family traces its roots to Nungua, one of the traditional Ga towns along the coast of Greater Accra, Ghana. We are a people shaped by the Atlantic, by the rhythms of Ga tradition, and by bonds of family that have held firm across generations.</p></div>
+  <div class="chapters">
   <div class="chapter"><h3>Roots in Nungua</h3><p>Our story begins in the coastal town of Nungua, among the Ga people of Greater Accra. This is where our ancestors lived, fished, and built the foundation we stand on today.</p></div>
   <div class="chapter"><h3>The Nii Tetteh Santeo Gate</h3><p>Through the lineage of Nii Tetteh Santeo, our gate in Borkwei We was established. It carries a name and a legacy: a thread of identity that connects every member of our family.</p></div>
   <div class="chapter"><h3>Expanding branches</h3><p>From Nungua, our family has spread across Accra, Ghana, and the world, keeping Ga identity and Borkwei We kinship alive wherever we go.</p></div>
   <div class="chapter"><h3>The living family</h3><p>We are the continuation of that story, and this website is how we make sure it is never forgotten.</p></div>
+  </div>
 </div></section>
 
 <section id="news"><div class="wrap">
@@ -194,8 +220,8 @@ footer b{display:block;font:600 1.2rem var(--display);}
 </div></section>
 
 <section class="share"><div class="wrap">
-  <h2>Know a relative who should see this?</h2>
-  <p class="lead">Send it to cousins, aunts, uncles and loved ones, wherever they may be.</p>
+  <div><h2>Know a relative who should see this?</h2>
+  <p class="lead">Send it to cousins, aunts, uncles and loved ones, wherever they may be.</p></div>
   <a class="button" href="https://wa.me/?text=Our%20family%20website%2C%20Borkwei%20We%20%28Nii%20Tetteh%20Santeo%20Gate%29%3A%20https%3A%2F%2Fjosephbortey2003-droid.github.io%2FBokweiWe-FamilySite%2F" target="_blank" rel="noopener">Share on WhatsApp</a>
 </div></section>
 </main>
