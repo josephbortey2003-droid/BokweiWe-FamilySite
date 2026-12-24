@@ -3,6 +3,9 @@
 <head>
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<meta name="theme-color" content="#0a2e42"/>
+<link rel="icon" href="images/chilli%20pepper.jpg"/>
+<link rel="apple-touch-icon" href="images/chilli%20pepper.jpg"/>
 <title>Borkwei We · Nii Tetteh Santeo Gate</title>
 <meta name="description" content="One root, many branches — a gathering place for our stories, our history, and the bonds that hold us together across generations."/>
 <!-- Link preview (WhatsApp, Facebook, X, iMessage) -->
@@ -11,314 +14,164 @@
 <meta property="og:title" content="Borkwei We · Nii Tetteh Santeo Gate"/>
 <meta property="og:description" content="One root, many branches — a gathering place for our stories, our history, and the bonds that hold us together across generations."/>
 <meta property="og:url" content="https://josephbortey2003-droid.github.io/BokweiWe-FamilySite/"/>
-<meta property="og:image" content="https://josephbortey2003-droid.github.io/BokweiWe-FamilySite/images/share-preview.jpg"/>
+<meta property="og:image" content="https://josephbortey2003-droid.github.io/BokweiWe-FamilySite/images/share-preview.jpg?v=2"/>
 <meta property="og:image:type" content="image/jpeg"/>
 <meta property="og:image:width" content="1200"/>
 <meta property="og:image:height" content="630"/>
 <meta property="og:image:alt" content="Borkwei We, Nii Tetteh Santeo Gate, with the chilli pepper clan symbol"/>
 <meta name="twitter:card" content="summary_large_image"/>
 <link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Crimson+Pro:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet"/>
 <style>
-*{box-sizing:border-box;margin:0;padding:0;}
 :root{
-  --sea1:#0a2e42;--sea2:#0f4d67;--sea3:#1a6a8a;--sea4:#2a8faf;
-  --sea5:#3db0d4;--sea6:#7fd0e8;--sea7:#b8e8f5;--sea8:#ddf3fa;
-  --cream:#f0f7fb;--text-dark:#0a2535;
+  --deep:#0a2e42;--sea:#0f4d67;--tide:#1a6a8a;--foam:#7fd0e8;--spray:#ddf3fa;
+  --shore:#f0f7fb;--ink:#0a2535;--soft:#2b4f63;--line:#b5d5e2;--pepper:#c8201f;
+  --display:'Playfair Display',Georgia,serif;--text:'Crimson Pro',Georgia,serif;
+  --gutter:clamp(1.25rem,5vw,2.5rem);
 }
-body{font-family:'Crimson Pro',serif;background:var(--cream);color:var(--text-dark);min-height:100vh;}
-.nav{background:var(--sea1);padding:0 2rem;display:flex;align-items:center;justify-content:space-between;height:66px;position:sticky;top:0;z-index:100;border-bottom:2px solid var(--sea5);}
-.nav-logo{display:flex;align-items:center;gap:12px;}
-.nav-pepper{width:44px;height:44px;border-radius:50%;background:var(--sea2);border:2px solid var(--sea5);overflow:hidden;display:flex;align-items:center;justify-content:center;flex-shrink:0;}
-.nav-pepper img{width:70px;height:70px;object-fit:cover;object-position:40% 50%;transform:rotate(-35deg) scale(1.3);}
-.nav-brand-text{display:flex;flex-direction:column;}
-.nav-brand-main{font-family:'Playfair Display',serif;color:var(--sea8);font-size:15px;font-weight:600;line-height:1.1;}
-.nav-brand-sub{color:var(--sea6);font-size:11px;letter-spacing:1.5px;text-transform:uppercase;opacity:0.85;}
-.nav-links{display:flex;}
-.nav-link{color:var(--sea7);font-size:13px;letter-spacing:1px;text-transform:uppercase;padding:8px 16px;cursor:pointer;border-radius:4px;transition:background 0.2s,color 0.2s;border:none;background:none;font-family:'Crimson Pro',serif;}
-.nav-link:hover{background:rgba(61,176,212,0.15);color:var(--sea8);}
-.nav-link.active{color:var(--sea8);border-bottom:2px solid var(--sea5);border-radius:0;}
-.page{display:none;animation:fadein 0.4s ease;}
-.page.active{display:block;}
-@keyframes fadein{from{opacity:0;transform:translateY(8px);}to{opacity:1;transform:none;}}
-.hero{background:var(--sea1);color:var(--sea8);padding:4.5rem 2rem 5rem;text-align:center;position:relative;overflow:hidden;}
-.hero-bg-rings{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;pointer-events:none;overflow:hidden;}
-.hero-logo-wrap{margin:0 auto 2rem;position:relative;z-index:2;width:120px;height:120px;border-radius:50%;background:var(--sea2);border:3px solid var(--sea5);overflow:hidden;display:flex;align-items:center;justify-content:center;box-shadow:0 0 0 8px rgba(61,176,212,0.1),0 0 0 16px rgba(61,176,212,0.05);}
-.hero-logo-wrap img{width:200px;height:200px;object-fit:cover;object-position:40% 50%;transform:rotate(-35deg) scale(1.2);}
-.hero h1{font-family:'Playfair Display',serif;font-size:clamp(2rem,6vw,3.4rem);font-weight:600;line-height:1.15;margin-bottom:0.3rem;color:var(--sea8);position:relative;}
-.hero-gate{font-family:'Playfair Display',serif;font-size:clamp(0.85rem,2.5vw,1.1rem);font-style:italic;color:var(--sea6);margin-bottom:0.3rem;position:relative;}
-.hero-tribe{font-size:11px;letter-spacing:3px;text-transform:uppercase;color:var(--sea5);margin-bottom:1.4rem;position:relative;}
-.hero-divider{display:flex;align-items:center;justify-content:center;gap:12px;margin:1.4rem auto;max-width:300px;position:relative;}
-.hdl{flex:1;height:1px;background:var(--sea4);opacity:0.6;}
-.hdd{width:5px;height:5px;background:var(--sea5);border-radius:50%;}
-.hero-tagline{font-size:1.1rem;font-style:italic;color:var(--sea6);max-width:500px;margin:0 auto 2rem;line-height:1.75;position:relative;}
-.hero-btn{background:var(--sea4);color:var(--sea1);border:none;padding:11px 30px;font-family:'Crimson Pro',serif;font-size:14px;font-weight:500;letter-spacing:1px;text-transform:uppercase;border-radius:3px;cursor:pointer;transition:background 0.2s,transform 0.1s;position:relative;}
-.hero-btn:hover{background:var(--sea5);transform:translateY(-1px);}
-.wave-foot{position:absolute;bottom:0;left:0;right:0;}
-.nungua-bar{background:var(--sea2);color:var(--sea7);text-align:center;padding:1.1rem 2rem;font-size:0.92rem;font-style:italic;}
-.nungua-bar strong{color:var(--sea5);font-style:normal;font-weight:500;}
-.section{padding:3.5rem 2rem;max-width:880px;margin:0 auto;}
-.section-label{font-size:11px;letter-spacing:3px;text-transform:uppercase;color:var(--sea4);margin-bottom:0.4rem;}
-.section-title{font-family:'Playfair Display',serif;font-size:1.9rem;font-weight:600;color:var(--sea2);margin-bottom:0.6rem;}
-.section-divider{width:40px;height:2.5px;background:var(--sea4);margin-bottom:1.8rem;border-radius:2px;}
-.body-text{font-size:1.05rem;line-height:1.85;color:#1a3d52;max-width:640px;}
-.cards-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.2rem;margin-top:2rem;}
-.card{background:#fff;border:0.5px solid #aad8ea55;border-radius:10px;padding:1.5rem 1.3rem;transition:transform 0.2s,border-color 0.2s;border-top:3px solid var(--sea7);}
-.card:hover{transform:translateY(-3px);border-top-color:var(--sea4);}
-.card-icon-wrap{width:44px;height:44px;background:var(--sea8);border-radius:8px;display:flex;align-items:center;justify-content:center;margin-bottom:1rem;}
-.card-title{font-family:'Playfair Display',serif;font-size:1.05rem;color:var(--sea2);margin-bottom:0.4rem;}
-.card-desc{font-size:0.9rem;color:#2a5a70;line-height:1.65;}
-.hr{border:none;border-top:0.5px solid #aad8ea40;margin:0;}
-.announcements{background:var(--sea8);border-left:3px solid var(--sea4);padding:1.8rem 2rem;border-radius:0 10px 10px 0;margin-top:2rem;}
-.ann-title{font-family:'Playfair Display',serif;font-size:1.15rem;color:var(--sea2);margin-bottom:1rem;}
-.ann-item{display:flex;gap:1rem;align-items:flex-start;margin-bottom:1rem;padding-bottom:1rem;border-bottom:0.5px solid #aad8ea55;}
-.ann-item:last-child{margin-bottom:0;padding-bottom:0;border-bottom:none;}
-.ann-dot{width:8px;height:8px;background:var(--sea4);border-radius:50%;margin-top:7px;flex-shrink:0;}
-.ann-text{font-size:0.95rem;color:var(--text-dark);line-height:1.6;}
-.ann-date{font-size:11px;color:var(--sea3);letter-spacing:0.5px;margin-top:2px;}
-.timeline{margin-top:2rem;}
-.tl-item{display:flex;gap:1.4rem;margin-bottom:2rem;}
-.tl-left{display:flex;flex-direction:column;align-items:center;flex-shrink:0;}
-.tl-year{background:var(--sea2);color:var(--sea6);font-size:11px;letter-spacing:1px;padding:4px 10px;border-radius:3px;font-weight:500;white-space:nowrap;}
-.tl-line{width:1px;flex:1;background:#aad8ea55;margin-top:6px;min-height:30px;}
-.tl-heading{font-family:'Playfair Display',serif;font-size:1.05rem;color:var(--sea2);margin-bottom:0.3rem;}
-.tl-body{font-size:0.9rem;color:#2a5a70;line-height:1.65;}
-.news-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.2rem;margin-top:2rem;}
-.news-card{background:#fff;border:0.5px solid #aad8ea55;border-radius:10px;overflow:hidden;transition:transform 0.2s;}
-.news-card:hover{transform:translateY(-2px);}
-.news-top{background:var(--sea2);padding:6px 14px;}
-.news-tag{font-size:10px;letter-spacing:1.5px;text-transform:uppercase;font-weight:500;color:var(--sea6);}
-.news-body{padding:1.2rem;}
-.news-headline{font-family:'Playfair Display',serif;font-size:0.98rem;color:var(--sea2);margin-bottom:0.4rem;line-height:1.4;}
-.news-excerpt{font-size:0.85rem;color:#2a5a70;line-height:1.6;}
-.news-meta{font-size:11px;color:var(--sea4);margin-top:0.6rem;}
-.footer{background:var(--sea1);color:var(--sea4);text-align:center;padding:2rem;font-size:0.85rem;letter-spacing:0.5px;border-top:2px solid var(--sea3);}
-.footer-name{color:var(--sea6);font-family:'Playfair Display',serif;font-size:1rem;display:block;margin-bottom:0.4rem;}
-.footer-sub{color:var(--sea4);font-size:0.8rem;}
+*{box-sizing:border-box;margin:0;padding:0;}
+html{scroll-behavior:smooth;scroll-padding-top:76px;-webkit-text-size-adjust:100%;}
+body{font:400 1.1875rem/1.6 var(--text);background:var(--shore);color:var(--ink);}
+a{color:inherit;}
+:focus-visible{outline:3px solid var(--pepper);outline-offset:3px;border-radius:3px;}
+.nav :focus-visible,.hero :focus-visible,.share :focus-visible{outline-color:var(--foam);}
+.wrap{max-width:900px;margin:0 auto;padding-inline:var(--gutter);}
+
+/* Header */
+.nav{background:var(--deep);color:var(--spray);position:sticky;top:0;z-index:10;}
+.nav .wrap{max-width:1100px;display:flex;align-items:center;justify-content:space-between;min-height:60px;}
+.brand{display:flex;align-items:center;gap:.7rem;min-height:48px;text-decoration:none;font:600 1.15rem var(--display);white-space:nowrap;}
+.brand img{width:40px;height:40px;border-radius:50%;background:#fff;}
+.links{display:flex;list-style:none;margin-right:-.75rem;}
+.links a{display:flex;align-items:center;min-height:48px;padding:0 .75rem;text-decoration:none;font-size:1.125rem;}
+.links a:hover{text-decoration:underline;text-underline-offset:.35em;}
+
+/* Hero */
+.hero{background:var(--deep);color:var(--spray);text-align:center;position:relative;overflow:hidden;padding:clamp(2.25rem,7vw,4.5rem) var(--gutter) clamp(5rem,10vw,7rem);}
+.hero>*{position:relative;}
+.hero .rings{position:absolute;left:50%;top:50%;width:900px;transform:translate(-50%,-50%);opacity:.13;pointer-events:none;}
+.symbol{display:block;width:132px;height:132px;margin:0 auto 1.6rem;border-radius:50%;background:#fff;border:3px solid var(--foam);}
+.hero h1{font:600 clamp(3.25rem,15vw,6.5rem)/1 var(--display);letter-spacing:-.015em;}
+.gate{font:italic 400 clamp(1.4rem,5.6vw,2.1rem)/1.3 var(--display);color:var(--foam);margin-top:.5rem;}
+.tagline{max-width:33rem;margin:1.4rem auto 0;font-size:clamp(1.2rem,3vw,1.4rem);line-height:1.5;text-wrap:balance;}
+.button{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:.5rem 1.6rem;background:var(--spray);color:var(--deep);font-weight:500;font-size:1.1875rem;text-decoration:none;border-radius:4px;}
+.button:hover{background:#fff;}
+.hero .button{margin-top:1.9rem;}
+.wave{position:absolute!important;left:0;bottom:-1px;width:100%;height:36px;display:block;}
+
+/* Sections */
+section{padding-block:clamp(3rem,8vw,5rem);}
+h2{font:600 clamp(1.9rem,7vw,2.75rem)/1.15 var(--display);color:var(--sea);text-wrap:balance;}
+h3{font:600 1.375rem/1.3 var(--display);color:var(--sea);}
+.lead{margin-top:1.1rem;max-width:36rem;}
+.lead+.lead{margin-top:.9rem;}
+
+/* Line of descent: one unbroken thread from the elder to us */
+.descent{list-style:none;margin-top:2.25rem;}
+.descent li{position:relative;padding:0 0 2.25rem 2.5rem;}
+.descent li::before{content:'';position:absolute;left:8px;top:.95rem;bottom:-.95rem;width:3px;background:var(--pepper);}
+.descent li::after{content:'';position:absolute;left:0;top:.6rem;width:19px;height:19px;border-radius:50%;background:var(--shore);border:3px solid var(--pepper);}
+.descent li:last-child{padding-bottom:0;}
+.descent li:last-child::before{display:none;}
+.descent li:last-child::after{background:var(--pepper);}
+.descent strong{display:block;font:600 clamp(1.55rem,6.4vw,2.4rem)/1.25 var(--display);color:var(--ink);}
+.descent span{color:var(--soft);}
+
+/* History */
+.history{background:#fff;}
+.chapter{border-top:1px solid var(--line);padding-top:1.4rem;margin-top:1.75rem;}
+.chapter p{margin-top:.4rem;max-width:36rem;}
+.lead+.chapter{margin-top:2.5rem;}
+
+/* News */
+.news{list-style:none;margin-top:2rem;}
+.news li{border-top:1px solid var(--line);padding:1.4rem 0;}
+.news li:last-child{padding-bottom:0;}
+.when{color:var(--tide);font-style:italic;}
+.news p{max-width:36rem;}
+
+/* Share + footer */
+.share{background:var(--sea);color:var(--spray);}
+.share h2{color:#fff;}
+.share .button{margin-top:1.6rem;}
+footer{background:var(--deep);color:var(--spray);padding:2rem 0;text-align:center;}
+footer b{display:block;font:600 1.2rem var(--display);}
+
+@media (max-width:479px){.brand span{display:none;}}
+@media (min-width:760px){
+  .symbol{width:150px;height:150px;}
+  .chapter,.news li{display:grid;grid-template-columns:15rem 1fr;column-gap:2.5rem;}
+  .chapter p{margin-top:0;}
+  .descent li{padding-left:3.25rem;}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto;}}
 </style>
 </head>
-<body>
+<body id="top">
 
-<nav class="nav">
-  <div class="nav-logo">
-    <div class="nav-pepper">
-      <img src="images/chilli pepper.jpg" alt="Bokwei We pepper logo" style="width:100%;height:100%; object-fit: contain;"/>
-    </div>
-    <div class="nav-brand-text">
-      <span class="nav-brand-main">Borkwei We</span>
-      <span class="nav-brand-sub">Nii Tetteh Santeo Gate</span>
-    </div>
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Borkwei We, back to top"><img src="images/chilli%20pepper.jpg" alt="" width="40" height="40"/><span>Borkwei We</span></a>
+    <nav aria-label="Main"><ul class="links">
+      <li><a href="#line">Our line</a></li>
+      <li><a href="#history">History</a></li>
+      <li><a href="#news">News</a></li>
+    </ul></nav>
   </div>
-  <div class="nav-links">
-    <button class="nav-link active" onclick="showPage('home',this)">Home</button>
-    <button class="nav-link" onclick="showPage('heritage',this)">Our Heritage</button>
-  </div>
-</nav>
+</header>
 
-<!-- HOME PAGE -->
-<div id="page-home" class="page active">
-
-  <div class="hero">
-    <div class="hero-bg-rings">
-      <svg width="700" height="700" viewBox="0 0 700 700" fill="none" opacity="0.07">
-        <circle cx="350" cy="350" r="120" stroke="#3db0d4" stroke-width="1"/>
-        <circle cx="350" cy="350" r="200" stroke="#3db0d4" stroke-width="0.8"/>
-        <circle cx="350" cy="350" r="290" stroke="#3db0d4" stroke-width="0.6"/>
-        <circle cx="350" cy="350" r="340" stroke="#2a8faf" stroke-width="0.5"/>
-      </svg>
-    </div>
-
-    <div class="hero-logo-wrap">
-      <img src="images/chilli pepper.jpg" alt="Bokwei We clan symbol — the chilli pepper" style="width:100%;height:100%; object-fit: contain;"/>
-    </div>
-
-    <div class="hero-tribe" style="position:relative;">Ga Tribe &middot; Nungua, Ghana</div>
-    <h1>Borkwei We</h1>
-    <div class="hero-gate">Nii Tetteh Santeo Gate</div>
-    <div class="hero-divider">
-      <div class="hdl"></div><div class="hdd"></div><div class="hdl"></div>
-    </div>
-    <p class="hero-tagline">One root, many branches &mdash; a gathering place for our stories, our history, and the bonds that hold us together across generations.</p>
-    <button class="hero-btn" onclick="showPage('heritage', document.querySelectorAll('.nav-link')[1])">Explore Our Heritage &rsaquo;</button>
-
-    <div class="wave-foot">
-      <svg viewBox="0 0 1200 36" preserveAspectRatio="none" width="100%" height="36">
-        <path d="M0 18 Q100 0 200 18 Q300 36 400 18 Q500 0 600 18 Q700 36 800 18 Q900 0 1000 18 Q1100 36 1200 18 L1200 36 L0 36Z" fill="#f0f7fb"/>
-      </svg>
-    </div>
-  </div>
-
-  <div class="nungua-bar">Rooted in <strong>Nungua</strong> &mdash; a proud <strong>Ga</strong> family of Ghana&rsquo;s Atlantic coast</div>
-
-  <div class="section">
-    <div class="section-label">Welcome</div>
-    <h2 class="section-title">Our Family, Our Home Online</h2>
-    <div class="section-divider"></div>
-    <p class="body-text">This website is a living space for every member of the Nii Tetteh Santeo We family &mdash; near and far. Here you&rsquo;ll find the stories of where we come from, updates on what&rsquo;s happening today, and a record of the milestones that bind us together across generations.</p>
-    <p class="body-text" style="margin-top:1rem;">Whether you grew up in Nungua or discovered your Ga roots later in life, through the Nii Tetteh Santeo gate &mdash; you are welcome here.</p>
-    <div class="cards-grid">
-      <div class="card">
-        <div class="card-icon-wrap">
-          <svg width="22" height="22" viewBox="0 0 22 22" fill="none"><rect x="2" y="4" width="18" height="14" rx="2" stroke="#1a6a8a" stroke-width="1.5"/><line x1="6" y1="8" x2="16" y2="8" stroke="#1a6a8a" stroke-width="1.2"/><line x1="6" y1="11" x2="14" y2="11" stroke="#1a6a8a" stroke-width="1.2"/><line x1="6" y1="14" x2="12" y2="14" stroke="#1a6a8a" stroke-width="1.2"/></svg>
-        </div>
-        <div class="card-title">Our Heritage</div>
-        <div class="card-desc">Discover where we come from &mdash; our Ga origins in Nungua, our traditions, and the generations who shaped us.</div>
-      </div>
-      <div class="card">
-        <div class="card-icon-wrap">
-          <svg width="22" height="22" viewBox="0 0 22 22" fill="none"><circle cx="11" cy="11" r="8" stroke="#1a6a8a" stroke-width="1.5"/><line x1="11" y1="6" x2="11" y2="11" stroke="#1a6a8a" stroke-width="1.5"/><line x1="11" y1="11" x2="15" y2="13" stroke="#1a6a8a" stroke-width="1.5"/></svg>
-        </div>
-        <div class="card-title">Family News</div>
-        <div class="card-desc">Births, achievements, events, reunions &mdash; everything happening across our family right now.</div>
-      </div>
-      <div class="card">
-        <div class="card-icon-wrap">
-          <svg width="22" height="22" viewBox="0 0 22 22" fill="none"><circle cx="8" cy="8" r="3" stroke="#1a6a8a" stroke-width="1.5"/><circle cx="15" cy="8" r="3" stroke="#1a6a8a" stroke-width="1.5"/><path d="M2 18c0-3 2.5-5 6-5s6 2 6 5" stroke="#1a6a8a" stroke-width="1.5" fill="none"/><path d="M15 13c2.5 0 5 2 5 5" stroke="#1a6a8a" stroke-width="1.5" fill="none"/></svg>
-        </div>
-        <div class="card-title">Stay Connected</div>
-        <div class="card-desc">A shared space to keep in touch with cousins, aunts, uncles, and loved ones wherever they may be.</div>
-      </div>
-    </div>
-  </div>
-
-  <hr class="hr"/>
-
-  <div class="section">
-    <div class="section-label">Latest</div>
-    <h2 class="section-title">Family Announcements</h2>
-    <div class="section-divider"></div>
-    <div class="announcements">
-      <div class="ann-title">What&rsquo;s happening in Bokwei We</div>
-      <div class="ann-item"><div class="ann-dot"></div><div><div class="ann-text">Annual family reunion &mdash; save the date! Details to be announced soon.</div><div class="ann-date">Upcoming</div></div></div>
-      <div class="ann-item"><div class="ann-dot"></div><div><div class="ann-text">New addition to the Bokwei We family &mdash; congratulations to [Name] on the birth of their child.</div><div class="ann-date">This month</div></div></div>
-      <div class="ann-item"><div class="ann-dot"></div><div><div class="ann-text">Welcome to our new family website! Share with relatives and help us grow this space together.</div><div class="ann-date">Site launch</div></div></div>
-    </div>
-  </div>
-
+<main>
+<div class="hero">
+  <svg class="rings" viewBox="0 0 700 700" fill="none" stroke="#7fd0e8" aria-hidden="true"><circle cx="350" cy="350" r="120"/><circle cx="350" cy="350" r="200"/><circle cx="350" cy="350" r="280"/><circle cx="350" cy="350" r="348"/></svg>
+  <img class="symbol" src="images/chilli%20pepper.jpg" alt="Red chilli peppers, the Borkwei We clan symbol" width="150" height="150"/>
+  <h1>Borkwei We</h1>
+  <p class="gate">Nii Tetteh Santeo Gate</p>
+  <p class="tagline">One root, many branches. A gathering place for our Ga family from Nungua, and for the stories that hold us together across generations.</p>
+  <a class="button" href="#line">See where we come from</a>
+  <svg class="wave" viewBox="0 0 1200 36" preserveAspectRatio="none" aria-hidden="true"><path d="M0 18 Q100 0 200 18 Q300 36 400 18 Q500 0 600 18 Q700 36 800 18 Q900 0 1000 18 Q1100 36 1200 18 L1200 36 L0 36Z" fill="#f0f7fb"/></svg>
 </div>
 
-<!-- HERITAGE PAGE -->
-<div id="page-heritage" class="page">
+<section id="line"><div class="wrap">
+  <h2>From Nuumo Borketey Larwei to you</h2>
+  <p class="lead">Whether you grew up in Nungua or discovered your Ga roots later in life, you are welcome here. This is the line that joins us.</p>
+  <ol class="descent">
+    <li><strong>Nuumo Borketey Larwei</strong><span>Father of Nuumo Borkwei</span></li>
+    <li><strong>Nuumo Borkwei</strong><span>Father of Nii Tetteh Santeo</span></li>
+    <li><strong>Nii Tetteh Santeo</strong><span>His youngest child, through whom our gate was established</span></li>
+    <li><strong>All of us</strong><span>In Nungua, across Accra and Ghana, and around the world</span></li>
+  </ol>
+</div></section>
 
-  <div class="hero" style="padding:3.5rem 2rem 4rem;">
-    <div class="hero-bg-rings">
-      <svg width="700" height="700" viewBox="0 0 700 700" fill="none" opacity="0.07">
-        <circle cx="350" cy="350" r="120" stroke="#3db0d4" stroke-width="1"/>
-        <circle cx="350" cy="350" r="200" stroke="#3db0d4" stroke-width="0.8"/>
-        <circle cx="350" cy="350" r="290" stroke="#3db0d4" stroke-width="0.6"/>
-      </svg>
-    </div>
-    <div class="hero-tribe" style="position:relative;">Ga People &middot; Nungua, Greater Accra</div>
-    <h1>History &amp; Current Affairs</h1>
-    <div class="hero-gate">Nii Tetteh Santeo Gate &middot; Borkwei We</div>
-    <div class="hero-divider"><div class="hdl"></div><div class="hdd"></div><div class="hdl"></div></div>
-    <p class="hero-tagline">From our ancestors on the shores of Nungua to our children &mdash; a record of who we are and where we are going.</p>
-    <div class="wave-foot">
-      <svg viewBox="0 0 1200 36" preserveAspectRatio="none" width="100%" height="36">
-        <path d="M0 18 Q100 0 200 18 Q300 36 400 18 Q500 0 600 18 Q700 36 800 18 Q900 0 1000 18 Q1100 36 1200 18 L1200 36 L0 36Z" fill="#f0f7fb"/>
-      </svg>
-    </div>
-  </div>
+<section id="history" class="history"><div class="wrap">
+  <h2>Where we come from</h2>
+  <p class="lead">The Borkwei We family traces its roots to Nungua, one of the traditional Ga towns along the coast of Greater Accra, Ghana. We are a people shaped by the Atlantic, by the rhythms of Ga tradition, and by bonds of family that have held firm across generations.</p>
+  <div class="chapter"><h3>Roots in Nungua</h3><p>Our story begins in the coastal town of Nungua, among the Ga people of Greater Accra. This is where our ancestors lived, fished, and built the foundation we stand on today.</p></div>
+  <div class="chapter"><h3>The Nii Tetteh Santeo Gate</h3><p>Through the lineage of Nii Tetteh Santeo, our gate in Borkwei We was established. It carries a name and a legacy: a thread of identity that connects every member of our family.</p></div>
+  <div class="chapter"><h3>Expanding branches</h3><p>From Nungua, our family has spread across Accra, Ghana, and the world, keeping Ga identity and Borkwei We kinship alive wherever we go.</p></div>
+  <div class="chapter"><h3>The living family</h3><p>We are the continuation of that story, and this website is how we make sure it is never forgotten.</p></div>
+</div></section>
 
-  <div class="nungua-bar">The <strong>Ga people</strong> of <strong>Nungua</strong> &mdash; a coastal people known for rich customs, Homowo, and unbreakable community spirit.</div>
+<section id="news"><div class="wrap">
+  <h2>Family news</h2>
+  <ul class="news">
+    <!-- TO ADD NEWS: copy this block, paste it just below this comment, and fill it in.
+    <li><p class="when">12 January 2027</p><div><h3>Headline</h3><p>What happened, and to whom.</p></div></li>
+    -->
+    <li><p class="when">Date to be announced</p><div><h3>Annual family reunion</h3><p>Plans are underway for the Borkwei We reunion. The location, date and details will be posted here.</p></div></li>
+    <li><p class="when">Every year</p><div><h3>Homowo, our Ga harvest festival</h3><p>As Ga people, Homowo is our most important festival. Updates on family celebrations will be shared here.</p></div></li>
+    <li><p class="when">Now open</p><div><h3>Our new family website</h3><p>Welcome! Share it with relatives and help us grow this space together.</p></div></li>
+  </ul>
+</div></section>
 
-  <div class="section">
-    <div class="section-label">Our History</div>
-    <h2 class="section-title">Where We Come From</h2>
-    <div class="section-divider"></div>
-    <p class="body-text">The Borkwei We family traces its roots to Nungua, one of the traditional Ga towns along the coast of Greater Accra, Ghana. We are a people shaped by the Atlantic, by the rhythms of Ga tradition, and by the bonds of family that have held firm across generations.</p>
+<section class="share"><div class="wrap">
+  <h2>Know a relative who should see this?</h2>
+  <p class="lead">Send it to cousins, aunts, uncles and loved ones, wherever they may be.</p>
+  <a class="button" href="https://wa.me/?text=Our%20family%20website%2C%20Borkwei%20We%20%28Nii%20Tetteh%20Santeo%20Gate%29%3A%20https%3A%2F%2Fjosephbortey2003-droid.github.io%2FBokweiWe-FamilySite%2F" target="_blank" rel="noopener">Share on WhatsApp</a>
+</div></section>
+</main>
 
-    <div class="timeline" style="margin-top:2.5rem;">
-      <div class="tl-item">
-        <div class="tl-left"><div class="tl-year">Origins</div><div class="tl-line"></div></div>
-        <div class="tl-content">
-          <div class="tl-heading">Roots in Nungua</div>
-          <div class="tl-body">The story of the Borkwei We family begins here &mdash; in the coastal town of Nungua, among the Ga people of Greater Accra. This is where our ancestors lived, fished, and built the foundation we stand on today.</div>
-        </div>
-      </div>
-      <div class="tl-item">
-        <div class="tl-left"><div class="tl-year">Heritage</div><div class="tl-line"></div></div>
-        <div class="tl-content">
-          <div class="tl-heading">The Nii Tetteh Santeo Gate</div>
-          <div class="tl-body">Through the lineage of Nii Tetteh Santeo, our gate in Borkwei We was established. This gate carries a name and a legacy &mdash; a thread of identity that connects every member of our family as he was the youngest child of Nuumo Borkwei, son of Nuumo Borketey Larwei.</div>
-        </div>
-      </div>
-      <div class="tl-item">
-        <div class="tl-left"><div class="tl-year">Growth</div><div class="tl-line"></div></div>
-        <div class="tl-content">
-          <div class="tl-heading">Expanding Branches</div>
-          <div class="tl-body">From Nungua, our family has spread across Accra, Ghana, and the world &mdash; while keeping the thread of Ga identity and Borkwei We kinship alive wherever we go.</div>
-        </div>
-      </div>
-      <div class="tl-item">
-        <div class="tl-left"><div class="tl-year">Today</div></div>
-        <div class="tl-content">
-          <div class="tl-heading">The Living Family</div>
-          <div class="tl-body">We are the continuation of that story &mdash; and this website is how we make sure it is never forgotten.</div>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <hr class="hr"/>
-
-  <div class="section">
-    <div class="section-label">Current Affairs</div>
-    <h2 class="section-title">Family News &amp; Updates</h2>
-    <div class="section-divider"></div>
-    <p class="body-text">From new arrivals to graduations, weddings to reunions &mdash; here is what is happening across the Bokwei We family right now.</p>
-    <div class="news-grid">
-      <div class="news-card">
-        <div class="news-top"><span class="news-tag">New Arrival</span></div>
-        <div class="news-body">
-          <div class="news-headline">Welcome to the newest member of Bokwei We</div>
-          <div class="news-excerpt">A new baby has joined our family tree. We celebrate this precious addition and wish the family joy and blessings.</div>
-          <div class="news-meta">Add date &middot; Add family branch</div>
-        </div>
-      </div>
-      <div class="news-card">
-        <div class="news-top"><span class="news-tag">Achievement</span></div>
-        <div class="news-body">
-          <div class="news-headline">Celebrating a graduation milestone</div>
-          <div class="news-excerpt">Proud congratulations to [Name] on completing their studies. The Bokwei We family cheers you on!</div>
-          <div class="news-meta">Add date &middot; Add family branch</div>
-        </div>
-      </div>
-      <div class="news-card">
-        <div class="news-top"><span class="news-tag">Reunion</span></div>
-        <div class="news-body">
-          <div class="news-headline">Annual family gathering &mdash; coming soon</div>
-          <div class="news-excerpt">Plans are underway for this year&rsquo;s Borkwei We reunion. Watch this space for location, date, and details.</div>
-          <div class="news-meta">Upcoming &middot; All branches</div>
-        </div>
-      </div>
-      <div class="news-card">
-        <div class="news-top"><span class="news-tag">Homowo</span></div>
-        <div class="news-body">
-          <div class="news-headline">Homowo &mdash; our Ga harvest festival</div>
-          <div class="news-excerpt">As Ga people, Homowo is our most important festival. Updates on family celebrations will be shared here.</div>
-          <div class="news-meta">Annual &middot; Nungua &amp; beyond</div>
-        </div>
-      </div>
-    </div>
-  </div>
-
-</div>
-
-<footer class="footer">
-  <span class="footer-name">Borkwei We &middot; Nii Tetteh Santeo Gate</span>
-  <span class="footer-sub">Ga People of Nungua, Ghana &middot; A private space for our family &middot; Made with love</span>
-</footer>
-
-<script>
-function showPage(id, btn) {
-  document.querySelectorAll('.page').forEach(function(p){p.classList.remove('active');});
-  document.querySelectorAll('.nav-link').forEach(function(b){b.classList.remove('active');});
-  document.getElementById('page-' + id).classList.add('active');
-  btn.classList.add('active');
-  window.scrollTo(0, 0);
-}
-</script>
+<footer><div class="wrap"><b>Borkwei We</b>Nii Tetteh Santeo Gate, Nungua, Ghana</div></footer>
 
 </body>
 </html>
